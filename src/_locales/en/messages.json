@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Chat X-Ray for Twitch — Local Statistics"
+  },
+  "extDescription": {
+    "message": "Local Twitch analytics: suspicious accounts, a repeat filter and an audience estimate based on chat activity."
+  }
+}

@@ -1,0 +1,52 @@
+Chat X-Ray Source-Available License v1.0
+Copyright (c) 2026 NOHOMOXD and the respective contributors.
+
+1. Permission to use and contribute
+You may download, inspect, build and use Chat X-Ray on your own device to
+estimate a stream's audience locally. Streamers may use it on monetized
+channels. You may modify the code for local testing or to submit changes
+to the official Chat X-Ray project. You may maintain a publicly readable
+source fork for that contribution process, with the notices below intact.
+
+2. Other projects and distribution
+You may modify, port to another programming language and publish the
+covered software, including as a separate extension or network service,
+under these terms. When first publishing an independent project based on
+this code, notify NOHOMOXD by sending a link to its public source, for
+example by opening an issue in the official repository. No approval or
+reply is required. Local changes and pull requests need no separate notice.
+
+3. Advertising, viewer data and source access
+You must not sell the software, its source code or any derivative build,
+or charge for access to them, whether directly, in a paid bundle, by
+subscription or through a hosted service. You must not sell viewer data.
+Derivative builds and services using this code must not display, inject
+or sell advertising. You must not
+use the software to sell audience reports, viewer profiles, subscriptions
+to viewer analytics, or access to viewer data. You must not add telemetry
+about viewers, collect their data centrally, or transmit their identifiers,
+messages or inferred behavior to an operator or third party for tracking.
+The official local analysis, local history, user-initiated export to the
+user's device and optional account-age lookup against Twitch are permitted.
+Users may save their statistics and choose to share them, including by
+sending a report or posting a screenshot. This does not authorize automatic
+tracking or the sale of viewer data.
+
+For every authorized distribution, make the complete corresponding source
+for that exact build, including changes and build instructions, publicly available
+free of charge under these terms at a clearly displayed link. For a
+network service using the code, provide the same access to its remote users.
+
+4. Attribution and branding
+Retain this license and all applicable copyright and third-party notices.
+An authorized derivative must identify its own publisher and display
+“Based on Chat X-Ray by NOHOMOXD” with a link to the official project in
+its About or settings screen and in any public store listing. A translated
+credit with the same meaning is acceptable. Use a distinct name and icon.
+Only official builds may use the Chat X-Ray name and logos as their brand.
+
+5. Scope and warranty
+These terms cover the project's original code and assets. Third-party
+components remain under their own licenses. All rights not expressly
+granted are reserved. The software is provided as is, without warranty
+of any kind, to the extent permitted by applicable law.
